@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T01:36:43+01:00",
+  "generated_at": "2026-11-30T11:19:31+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -9,11 +9,11 @@
       "source_url": "https://www.lercherl.at/wochenmenue.html",
       "days": [
         {
-          "date": "2026-11-23",
+          "date": "2026-11-30",
           "items": [
             {
               "label": "Menü 1",
-              "name": "Naturschnitzel mit Basmatireis",
+              "name": "Schweinsbraten mit Erdäpfelknödel und Krautsalat",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -28,18 +28,18 @@
           ]
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-12-01",
           "items": [
             {
               "label": "Menü 1",
-              "name": "Gebackenes Schweinsschnitzel mit Erdäpfel-Vogerlsalat",
+              "name": "Gebackene Fledermaus mit Erdäpfel-Vogerlsalat",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
             },
             {
               "label": "Menü 2",
-              "name": "Eiernockerl mit Salat",
+              "name": "Erdäpfelgulasch mit Hausbrot",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -47,18 +47,18 @@
           ]
         },
         {
-          "date": "2026-11-25",
+          "date": "2026-12-02",
           "items": [
             {
               "label": "Menü 1",
-              "name": "Faschierter Braten mit Erdäpfelpüree und Röstzwiebeln",
+              "name": "Geselchtes mit Erdäpfelpüree und Röstzwiebeln",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
             },
             {
               "label": "Menü 2",
-              "name": "Cremespinat mit Rösti und Spiegelei",
+              "name": "Teigwaren mit Kürbis, Asmonte und Blattsalat",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -66,7 +66,7 @@
           ]
         },
         {
-          "date": "2026-11-26",
+          "date": "2026-12-03",
           "items": [
             {
               "label": "Menü 1",
@@ -77,7 +77,7 @@
             },
             {
               "label": "Menü 2",
-              "name": "Fisolengulasch mit Hausbrot",
+              "name": "Kohlgemüse mit Erdäpfeln",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -85,7 +85,7 @@
           ]
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-12-04",
           "items": [
             {
               "label": "Menü 1",
@@ -96,7 +96,7 @@
             },
             {
               "label": "Menü 2",
-              "name": "Kaiserschmarren mit Apfelmus",
+              "name": "Mohnnudeln mit Apfelmus",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -116,7 +116,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-11-30T01:36:35+01:00",
+      "fetched_at": "2026-11-30T11:19:13+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -127,7 +127,7 @@
       "source_url": "https://www.osfizio.at/mittagsmenus/",
       "days": [
         {
-          "date": "2026-11-27",
+          "date": "2026-11-30",
           "items": [
             {
               "label": "Menü 1",
@@ -139,17 +139,17 @@
             },
             {
               "label": "Menü 2",
-              "name": "Lasagna di mare (mit Lachs, Zucchini, , Ricotta)",
+              "name": "Pasta mit Rohhschinken-Würfeln, Tomaten-Obers-Sauce, Parmigiano",
               "price": 10.9,
-              "allergens": "A, C, D, G",
+              "allergens": "A, G, L",
               "vegetarian": null,
-              "description": "Vorspeise: Erbsencremesuppe (L)"
+              "description": "Vorspeise: Gemüsecremesuppe (L)"
             }
           ]
         }
       ],
       "notes": [],
-      "fetched_at": "2026-11-30T01:36:37+01:00",
+      "fetched_at": "2026-11-30T11:19:15+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
@@ -318,7 +318,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-11-30T01:36:38+01:00",
+      "fetched_at": "2026-11-30T11:19:27+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -450,7 +450,7 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-11-30T01:36:43+01:00",
+      "fetched_at": "2026-11-30T11:19:31+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
