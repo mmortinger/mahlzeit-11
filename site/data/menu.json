@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T19:21:21+01:00",
+  "generated_at": "2026-11-30T01:36:43+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -20,7 +20,7 @@
             },
             {
               "label": "Menü 2",
-              "name": "Gebackener Kürbis mit Sauce Tartare und Blattsalat",
+              "name": "Gebackener Karfiol mit Sauce Tartare und Blattsalat",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -116,7 +116,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-11-27T19:20:54+01:00",
+      "fetched_at": "2026-11-30T01:36:35+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -126,53 +126,6 @@
       "name": "Osfizio",
       "source_url": "https://www.osfizio.at/mittagsmenus/",
       "days": [
-        {
-          "date": "2026-11-23",
-          "items": [
-            {
-              "label": "Menü 1",
-              "name": "Sfiziotta (Römische Pinsa) mit Tomatensauce, Büffelmozzarella, Basilikum",
-              "price": 11.9,
-              "allergens": "A, G",
-              "vegetarian": null,
-              "description": "Vorspeise: Gemischter Salat"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "items": [
-            {
-              "label": "Menü 2",
-              "name": "Lasagna classica (mit Tomatensauce, Mozzarella, Rindsfaschiertem)",
-              "price": 10.9,
-              "allergens": "A, C, G, L, O",
-              "vegetarian": null,
-              "description": "Vorspeise: Brokkolicremesuppe (L)"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "items": [
-            {
-              "label": "Menü 1",
-              "name": "Sfiziotta (Römische Pinsa) mit Tomatensauce, Mozzarella, Salami",
-              "price": 11.9,
-              "allergens": "A, G",
-              "vegetarian": null,
-              "description": "Vorspeise: Gemischter Salat"
-            },
-            {
-              "label": "Menü 2",
-              "name": "Pasta allo scarpariello (mit frischen Tomaten, Parmigiano, Pecorino-Käse, Basilikum",
-              "price": 10.9,
-              "allergens": "A, G, L",
-              "vegetarian": null,
-              "description": "Vorspeise: Kichererbsencremesuppe (L)"
-            }
-          ]
-        },
         {
           "date": "2026-11-27",
           "items": [
@@ -196,9 +149,9 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-11-27T15:04:34+01:00",
-      "stale": true,
-      "error": "BlockedError: Bot-Schutz der Website (Seite „Einen Moment bitte …“)",
+      "fetched_at": "2026-11-30T01:36:37+01:00",
+      "stale": false,
+      "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
       "empty_hint": "Osfizio stellt nur das Tagesmenü online – oft erst am Vormittag, manchmal schon am Vorabend."
     },
@@ -208,25 +161,51 @@
       "source_url": "https://frugavital.at/",
       "days": [
         {
-          "date": "2026-11-23",
+          "date": "2026-11-30",
           "items": [
             {
               "label": "Gericht 1",
-              "name": "Schinkenfleckerl mit Salat",
+              "name": "Gebackener Emmentaler mit Sauce Tartare",
               "price": 10.9,
               "allergens": null,
               "vegetarian": null
             },
             {
               "label": "Gericht 2",
-              "name": "Kümmelbraten mit Reis und Krautsalat",
+              "name": "Champignonsauce mit Knödel",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "½ Brathuhn mit Reis und Salat",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-01",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Gebackenes Hühnerfilet mit Erdäpfelsalat",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Letscho-Braten mit Reis",
               "price": 13.9,
               "allergens": null,
               "vegetarian": null
             },
             {
               "label": "Gericht 3",
-              "name": "Rindsschnitzel mit Teigwaren und Preiselbeeren",
+              "name": "Wild-Ragout mit Zwiebelsauce und Knödel",
               "price": 15.9,
               "allergens": null,
               "vegetarian": null
@@ -234,25 +213,51 @@
           ]
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-12-02",
           "items": [
             {
               "label": "Gericht 1",
-              "name": "Kalbs-Gulasch mit Nockerln",
-              "price": 14.9,
-              "allergens": null,
-              "vegetarian": null
-            },
-            {
-              "label": "Gericht 2",
-              "name": "Bratwurst mit Sauerkraut und Erdäpfeln",
+              "name": "Gebackener Leberkäse mit Salat",
               "price": 10.9,
               "allergens": null,
               "vegetarian": null
             },
             {
+              "label": "Gericht 2",
+              "name": "Zwiebelrostbraten mit Braterdäpfel und Röstzwiebeln",
+              "price": 15.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
               "label": "Gericht 3",
-              "name": "Gekochtes Schulterscherzel mit Dillerdäpfel",
+              "name": "Selchfleisch mit Sauerkraut und Knödel",
+              "price": 12.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Gebackener Karfiol mit Sauce Tartare",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Reisfleisch mit Salat",
+              "price": 12.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "Gekochtes Schulterscherzel mit Cremespinat und Erdäpfelschmarrn",
               "price": 15.9,
               "allergens": null,
               "vegetarian": null
@@ -260,59 +265,7 @@
           ]
         },
         {
-          "date": "2026-11-25",
-          "items": [
-            {
-              "label": "Gericht 1",
-              "name": "Gebackene Schweineleber mit Erdäpfelsalat",
-              "price": 12.9,
-              "allergens": null,
-              "vegetarian": null
-            },
-            {
-              "label": "Gericht 2",
-              "name": "Krautfleisch mit Knödel",
-              "price": 12.9,
-              "allergens": null,
-              "vegetarian": null
-            },
-            {
-              "label": "Gericht 3",
-              "name": "Kalbsrollbraten mit Gemüse und Reis",
-              "price": 14.9,
-              "allergens": null,
-              "vegetarian": null
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "items": [
-            {
-              "label": "Gericht 1",
-              "name": "Gemüsestrudel mit Erdäpfel und Dip",
-              "price": 10.9,
-              "allergens": null,
-              "vegetarian": null
-            },
-            {
-              "label": "Gericht 2",
-              "name": "Gefüllte Kalbsbrust mit Salat",
-              "price": 14.9,
-              "allergens": null,
-              "vegetarian": null
-            },
-            {
-              "label": "Gericht 3",
-              "name": "Fleischlaibchen mit Püree und Röstzwiebeln",
-              "price": 12.9,
-              "allergens": null,
-              "vegetarian": null
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-12-04",
           "items": [
             {
               "label": "Gericht 1",
@@ -330,14 +283,14 @@
             },
             {
               "label": "Gericht 3",
-              "name": "Gänsekeule mit Rotkraut und Kartoffelknödel",
-              "price": 24.9,
+              "name": "Jungschweinsbraten mit Krautsalat und Serviettenknödel",
+              "price": 13.9,
               "allergens": null,
               "vegetarian": null
             },
             {
               "label": "Gericht 4",
-              "name": "Germknödel mit Zuckermohn und Butter",
+              "name": "Kaiserschmarrn mit Kompott",
               "price": 9.9,
               "allergens": null,
               "vegetarian": null
@@ -345,25 +298,18 @@
           ]
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-12-05",
           "items": [
             {
               "label": "Gericht 1",
-              "name": "Kalbsrahmbeuschel mit Knödel",
-              "price": 13.9,
+              "name": "Boeuf Stroganoff mit Nockerl",
+              "price": 15.9,
               "allergens": null,
               "vegetarian": null
             },
             {
               "label": "Gericht 2",
-              "name": "Gänsekeule mit Rotkraut und Kartoffelknödel",
-              "price": 24.9,
-              "allergens": null,
-              "vegetarian": null
-            },
-            {
-              "label": "Gericht 3",
-              "name": "Gebackene Augsburger mit Erdäpfelsalat",
+              "name": "Cevapcici mit Pommes und Zwiebelsenf",
               "price": 10.9,
               "allergens": null,
               "vegetarian": null
@@ -372,7 +318,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-11-27T19:21:17+01:00",
+      "fetched_at": "2026-11-30T01:36:38+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -380,125 +326,8 @@
     {
       "id": "interspar",
       "name": "Interspar",
-      "source_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw48/",
+      "source_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw49/",
       "days": [
-        {
-          "date": "2026-11-23",
-          "items": [
-            {
-              "label": "Klassisch",
-              "name": "Steirisches Wurzelfleisch mit Kren und Schnittlauchkartoffeln",
-              "price": 9.4,
-              "allergens": "L, O",
-              "vegetarian": null
-            },
-            {
-              "label": "Vegetarisch",
-              "name": "Kichererbsencurry mit Basmatireis",
-              "price": 8.4,
-              "allergens": "H, M",
-              "vegetarian": true,
-              "tags": [
-                "vegan"
-              ]
-            }
-          ]
-        },
-        {
-          "date": "2026-11-24",
-          "items": [
-            {
-              "label": "Klassisch",
-              "name": "Penne mit Geflügel-Polpette, Tomatensauce, Babyspinat und Gran Moravia",
-              "price": 9.4,
-              "allergens": "A, C, G",
-              "vegetarian": null
-            },
-            {
-              "label": "Vegetarisch",
-              "name": "Spinat-Palatschinken mit Käserahmsauce und Petersilienkartoffeln",
-              "price": 8.4,
-              "allergens": "A, C, G",
-              "vegetarian": true
-            }
-          ]
-        },
-        {
-          "date": "2026-11-25",
-          "items": [
-            {
-              "label": "Klassisch",
-              "name": "Buntbarschfilet „Florentiner Art“ mit Salzkartoffeln",
-              "price": 9.4,
-              "allergens": "D, G",
-              "vegetarian": null
-            },
-            {
-              "label": "Vegetarisch",
-              "name": "Karamellisierte Krautfleckerl mit Schnittlauch",
-              "price": 8.4,
-              "allergens": "A, C, O",
-              "vegetarian": true
-            }
-          ]
-        },
-        {
-          "date": "2026-11-26",
-          "items": [
-            {
-              "label": "Klassisch",
-              "name": "Hühnergeschnetzeltes in Paprikarahmsauce, mit Kroketten",
-              "price": 9.4,
-              "allergens": "A, G, L",
-              "vegetarian": null
-            },
-            {
-              "label": "Vegetarisch",
-              "name": "Veggie-Burger mit Pommes",
-              "price": 8.4,
-              "allergens": "A, F, G, M",
-              "vegetarian": true
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "items": [
-            {
-              "label": "Klassisch",
-              "name": "Gebackenes Seelachsfilet MSC zertifiziert, mit Petersilienkartoffeln und Sauce Tartare",
-              "price": 9.4,
-              "allergens": "A, D, M",
-              "vegetarian": null
-            },
-            {
-              "label": "Vegetarisch",
-              "name": "Gefüllter Paprika mit Zartweizenfüllung, dazu Tomatensauce und Petersilienkartoffeln",
-              "price": 8.4,
-              "allergens": "A, G",
-              "vegetarian": true
-            }
-          ]
-        },
-        {
-          "date": "2026-11-28",
-          "items": [
-            {
-              "label": "Klassisch",
-              "name": "Bauern Cordon bleu vom Schwein, mit Speck und Käse gefüllt, dazu Petersilienkartoffeln",
-              "price": 9.4,
-              "allergens": "A, C, G",
-              "vegetarian": null
-            },
-            {
-              "label": "Vegetarisch",
-              "name": "Gemüsegröstl mit Spiegelei",
-              "price": 8.4,
-              "allergens": "C, G, M",
-              "vegetarian": true
-            }
-          ]
-        },
         {
           "date": "2026-11-30",
           "items": [
@@ -621,15 +450,15 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-11-27T19:21:21+01:00",
+      "fetched_at": "2026-11-30T01:36:43+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
       "empty_hint": "Der Menüplan für diese Woche ist noch nicht online.",
-      "flyer_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw48/",
-      "preview_image": "https://cdn.ipaper.io/OpenGraphImage.ashx?v=eyJQYXBlckd1aWQiOiIzN2E2ZWY5NS02MTFjLTQ4NDQtYTI1ZC1iYzM3MGEwZGJlMGEiLCJQYWdlTnVtYmVyIjoxLCJQYWdlQ291bnQiOjEsIlN0YXJ0T25TcHJlYWQiOmZhbHNlLCJVcmwiOiIvaW50ZXJzcGFyLWF1c3RyaWEvbWVudXBsYW5lL21lbnVwbGFuLWt3NDgvIiwiUGFydG5lck5hbWUiOiJpUGFwZXIifQ==",
-      "valid_from": "2026-11-23",
-      "valid_to": "2026-11-28"
+      "flyer_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw49/",
+      "preview_image": "https://cdn.ipaper.io/OpenGraphImage.ashx?v=eyJQYXBlckd1aWQiOiIxZmNmMGM5My05NmMwLTRkMzItYjM0NC0zYTc0NTIzYmZkMDciLCJQYWdlTnVtYmVyIjoxLCJQYWdlQ291bnQiOjEsIlN0YXJ0T25TcHJlYWQiOmZhbHNlLCJVcmwiOiIvaW50ZXJzcGFyLWF1c3RyaWEvbWVudXBsYW5lL21lbnVwbGFuLWt3NDkvIiwiUGFydG5lck5hbWUiOiJpUGFwZXIifQ==",
+      "valid_from": "2026-11-30",
+      "valid_to": "2026-12-05"
     }
   ]
 }
