@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T11:28:05+01:00",
+  "generated_at": "2026-12-04T03:23:02+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -116,7 +116,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-12-03T11:27:58+01:00",
+      "fetched_at": "2026-12-04T03:22:55+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -209,10 +209,31 @@
               "description": "Vorspeise: Karfiolcremesuppe (L)"
             }
           ]
+        },
+        {
+          "date": "2026-12-04",
+          "items": [
+            {
+              "label": "Menü 1",
+              "name": "Sfiziotta (Römische Pinsa) mit Tomatensauce, Büffelmozzarella, Radicchio, Sardellen (A, D, G, )",
+              "price": 11.9,
+              "allergens": null,
+              "vegetarian": null,
+              "description": "Vorspeise: Gemischter Salat"
+            },
+            {
+              "label": "Menü 2",
+              "name": "Lasagna mit Lachs und gebratene Endivien",
+              "price": 10.9,
+              "allergens": "A, D, G, L",
+              "vegetarian": null,
+              "description": "Vorspeise: Kichererbsencremesuppe (L)"
+            }
+          ]
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-03T11:27:59+01:00",
+      "fetched_at": "2026-12-04T03:22:57+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
@@ -381,7 +402,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-03T11:28:01+01:00",
+      "fetched_at": "2026-12-04T03:22:58+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -513,7 +534,7 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-12-03T11:28:05+01:00",
+      "fetched_at": "2026-12-04T03:23:02+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
