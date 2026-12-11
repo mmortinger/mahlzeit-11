@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T02:46:42+01:00",
+  "generated_at": "2026-12-11T17:56:40+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -102,7 +102,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-12-11T02:46:32+01:00",
+      "fetched_at": "2026-12-11T17:56:31+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -198,7 +198,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-11T02:46:34+01:00",
+      "fetched_at": "2026-12-11T17:56:33+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
@@ -350,10 +350,173 @@
               "vegetarian": null
             }
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Fisolen-Würstel-Eintopf",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Schweinefilet in Pilzsauce mit Kroketten",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "Cordon Bleu vom Huhn mit Erdäpfelsalat",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Gnocchi mit Ratatouille-Gemüse",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Gekochtes Rindfleisch mit Kohlrabigemüse und Erdäpfeln",
+              "price": 15.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "Zwiebel-Schnitzel mit Röstzwiebeln und Braterdäpfeln",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Hühnercurry Hawaii mit Reis",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Spare Ribs mit Pommes und Cocktailsauce",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "Augsburger mit Rahmgemüse und Erdäpfeln",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Krautfleckerl",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Butter-Rahm-Schnitzel mit Gemüse und Erdäpfeln",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "Wild-Gulasch mit Knödel und Preiselbeeren",
+              "price": 14.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Kabeljaufilet gebacken mit Erdäpfelsalat",
+              "price": 15.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Fisch Natur mit Gemüse und Erdäpfeln",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 3",
+              "name": "Gebackener Karpfen mit Erdäpfel-Mayonnaise-Salat",
+              "price": 14.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 4",
+              "name": "Spanferkelessen mit Krautsalat und Knödel",
+              "price": 14.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 5",
+              "name": "Scheiterhaufen mit Apfelmus",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "items": [
+            {
+              "label": "Gericht 1",
+              "name": "Gebackene Fledermaus mit Erdäpfelsalat",
+              "price": 13.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Gericht 2",
+              "name": "Erdäpfelgulasch mit Gebäck",
+              "price": 10.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-11T02:46:35+01:00",
+      "fetched_at": "2026-12-11T17:56:35+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -599,7 +762,7 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-12-11T02:46:42+01:00",
+      "fetched_at": "2026-12-11T17:56:40+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
