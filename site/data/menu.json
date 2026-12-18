@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T14:11:03+01:00",
+  "generated_at": "2026-12-18T16:11:45+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -109,6 +109,94 @@
               "vegetarian": null
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "items": [
+            {
+              "label": "Menü 1",
+              "name": "Hascheehörnchen mit Blattsalat",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Menü 2",
+              "name": "Kürbisgemüse mit Salzerdäpfeln",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "items": [
+            {
+              "label": "Menü 1",
+              "name": "Gebackenes Schweinsschnitzerl mit Erdäpfel-Vogerlsalat",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Menü 2",
+              "name": "Linsen mit Serviettenknödel",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "items": [
+            {
+              "label": "Menü 1",
+              "name": "Naturschnitzerl mit Reis",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Menü 2",
+              "name": "Gebackene Champignons mit Sauce Tartare und Blattsalat",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "items": [
+            {
+              "label": "Menü 1",
+              "name": "Weihnachten, wir haben geschlossen.",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "items": [
+            {
+              "label": "Menü 1",
+              "name": "Christtag, wir haben geschlossen.",
+              "price": 9.9,
+              "allergens": null,
+              "vegetarian": null
+            },
+            {
+              "label": "Freitags-Spezial",
+              "name": "Zander gebraten oder gebacken als Freitagsmenü mit Suppe",
+              "price": 12.9,
+              "allergens": null,
+              "vegetarian": null
+            }
+          ]
         }
       ],
       "notes": [
@@ -116,7 +204,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-12-18T14:10:52+01:00",
+      "fetched_at": "2026-12-18T16:11:36+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -233,7 +321,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-18T14:10:53+01:00",
+      "fetched_at": "2026-12-18T16:11:37+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
@@ -513,7 +601,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-18T14:10:55+01:00",
+      "fetched_at": "2026-12-18T16:11:39+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -756,7 +844,7 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-12-18T14:11:03+01:00",
+      "fetched_at": "2026-12-18T16:11:45+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
