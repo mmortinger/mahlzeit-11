@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T16:11:45+01:00",
+  "generated_at": "2026-12-20T22:50:50+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -204,7 +204,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-12-18T16:11:36+01:00",
+      "fetched_at": "2026-12-20T22:50:43+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -321,7 +321,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-18T16:11:37+01:00",
+      "fetched_at": "2026-12-20T22:50:45+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
@@ -601,7 +601,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-18T16:11:39+01:00",
+      "fetched_at": "2026-12-20T22:50:47+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -609,7 +609,7 @@
     {
       "id": "interspar",
       "name": "Interspar",
-      "source_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw51/",
+      "source_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw52/",
       "days": [
         {
           "date": "2026-12-14",
@@ -844,15 +844,15 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-12-18T16:11:45+01:00",
+      "fetched_at": "2026-12-20T22:50:50+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
       "empty_hint": "Der Menüplan für diese Woche ist noch nicht online.",
-      "flyer_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw51/",
-      "preview_image": "https://cdn.ipaper.io/OpenGraphImage.ashx?v=eyJQYXBlckd1aWQiOiI2NGQ1MDQyNS1iMTM0LTRiNjktYWYxZi00M2ViZmNjZGRlMzYiLCJQYWdlTnVtYmVyIjoxLCJQYWdlQ291bnQiOjEsIlN0YXJ0T25TcHJlYWQiOmZhbHNlLCJVcmwiOiIvaW50ZXJzcGFyLWF1c3RyaWEvbWVudXBsYW5lL21lbnVwbGFuLWt3NTEvIiwiUGFydG5lck5hbWUiOiJpUGFwZXIifQ==",
-      "valid_from": "2026-12-14",
-      "valid_to": "2026-12-19"
+      "flyer_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw52/",
+      "preview_image": "https://cdn.ipaper.io/OpenGraphImage.ashx?v=eyJQYXBlckd1aWQiOiJhNjdhZThjMC0zMjU5LTQ2NzgtOTRlYy1hZmE4NDcyZWUwMzAiLCJQYWdlTnVtYmVyIjoxLCJQYWdlQ291bnQiOjEsIlN0YXJ0T25TcHJlYWQiOmZhbHNlLCJVcmwiOiIvaW50ZXJzcGFyLWF1c3RyaWEvbWVudXBsYW5lL21lbnVwbGFuLWt3NTIvIiwiUGFydG5lck5hbWUiOiJpUGFwZXIifQ==",
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-26"
     }
   ]
 }
