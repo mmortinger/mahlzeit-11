@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T15:11:05+01:00",
+  "generated_at": "2026-12-27T23:34:18+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -102,7 +102,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-12-25T15:10:53+01:00",
+      "fetched_at": "2026-12-27T23:33:52+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -178,8 +178,8 @@
       ],
       "notes": [],
       "fetched_at": "2026-12-25T15:10:56+01:00",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "BlockedError: Bot-Schutz der Website (Seite „Einen Moment bitte …“)",
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
       "empty_hint": "Osfizio stellt nur das Tagesmenü online – oft erst am Vormittag, manchmal schon am Vorabend."
     },
@@ -379,7 +379,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-25T15:10:57+01:00",
+      "fetched_at": "2026-12-27T23:34:15+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -387,7 +387,7 @@
     {
       "id": "interspar",
       "name": "Interspar",
-      "source_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw52/",
+      "source_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw53/",
       "days": [
         {
           "date": "2026-12-21",
@@ -622,15 +622,15 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-12-25T15:11:05+01:00",
+      "fetched_at": "2026-12-27T23:34:18+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
       "empty_hint": "Der Menüplan für diese Woche ist noch nicht online.",
-      "flyer_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw52/",
-      "preview_image": "https://cdn.ipaper.io/OpenGraphImage.ashx?v=eyJQYXBlckd1aWQiOiJhNjdhZThjMC0zMjU5LTQ2NzgtOTRlYy1hZmE4NDcyZWUwMzAiLCJQYWdlTnVtYmVyIjoxLCJQYWdlQ291bnQiOjEsIlN0YXJ0T25TcHJlYWQiOmZhbHNlLCJVcmwiOiIvaW50ZXJzcGFyLWF1c3RyaWEvbWVudXBsYW5lL21lbnVwbGFuLWt3NTIvIiwiUGFydG5lck5hbWUiOiJpUGFwZXIifQ==",
-      "valid_from": "2026-12-21",
-      "valid_to": "2026-12-26"
+      "flyer_url": "https://flugblatt.interspar.at/menuplane/menuplan-kw53/",
+      "preview_image": "https://cdn.ipaper.io/OpenGraphImage.ashx?v=eyJQYXBlckd1aWQiOiJmZDZmMmJmYy1hNjU1LTQ4MDYtOTliZS1jZDc0YmJkY2Q0ZWUiLCJQYWdlTnVtYmVyIjoxLCJQYWdlQ291bnQiOjEsIlN0YXJ0T25TcHJlYWQiOmZhbHNlLCJVcmwiOiIvaW50ZXJzcGFyLWF1c3RyaWEvbWVudXBsYW5lL21lbnVwbGFuLWt3NTMvIiwiUGFydG5lck5hbWUiOiJpUGFwZXIifQ==",
+      "valid_from": "2026-12-28",
+      "valid_to": "2027-01-02"
     }
   ]
 }
