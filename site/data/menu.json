@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:39:07+01:00",
+  "generated_at": "2026-12-28T14:30:58+01:00",
   "timezone": "Europe/Vienna",
   "restaurants": [
     {
@@ -102,7 +102,7 @@
         "Täglich als Alternative: Gebackenes Wiener Schnitzel mit Erdäpfel-Vogerlsalat",
         "Für Informationen zu den Allergenen fragen Sie gerne unsere Kellner."
       ],
-      "fetched_at": "2026-12-28T09:38:58+01:00",
+      "fetched_at": "2026-12-28T14:30:49+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Alle Menüs mit Tagessuppe"
@@ -113,11 +113,11 @@
       "source_url": "https://www.osfizio.at/mittagsmenus/",
       "days": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-28",
           "items": [
             {
               "label": "Menü 1",
-              "name": "Sfiziotta (Römische Pinsa) mit Tomatensauce, Mozzarella, Salami",
+              "name": "Sfiziotta (Römische Pinsa) mit Tomatensauce, Mozzarella, Schinken",
               "price": 11.9,
               "allergens": "A, G",
               "vegetarian": null,
@@ -125,17 +125,17 @@
             },
             {
               "label": "Menü 2",
-              "name": "Lasagna Classica (mit Tomatensauce, Mozzarella, Faschiertem)",
+              "name": "Pasta allo scarpariello (mit frischen Tomaten, Parmigiano, Pecorino)",
               "price": 10.9,
-              "allergens": "A, C, G, L, O",
+              "allergens": "A, G, L",
               "vegetarian": null,
-              "description": "Vorspeise: Gemüsecremesuppe (L)"
+              "description": "Vorspeise: Linsensuppe (L)"
             }
           ]
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-28T09:39:00+01:00",
+      "fetched_at": "2026-12-28T14:30:50+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Vorspeise (Salat oder Suppe) · Mo–Fr 11:30–15:00 Uhr",
@@ -233,7 +233,7 @@
         }
       ],
       "notes": [],
-      "fetched_at": "2026-12-28T09:39:02+01:00",
+      "fetched_at": "2026-12-28T14:30:51+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Immer zu haben: Surschnitzel, Hühnerschnitzel und Kabeljaufilet"
@@ -476,7 +476,7 @@
         "Solange der Vorrat reicht",
         "Neuer Menüplan meist schon ab Donnerstag für die Folgewoche"
       ],
-      "fetched_at": "2026-12-28T09:39:07+01:00",
+      "fetched_at": "2026-12-28T14:30:58+01:00",
       "stale": false,
       "error": null,
       "subtitle": "Mit Suppe oder Menüsalat · täglich 10:30–16:00 Uhr",
